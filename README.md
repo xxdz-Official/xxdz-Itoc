@@ -160,7 +160,7 @@ Itoc编辑器专注于提供最简单直观的crazy error程序开发体验：
 
 如果你对模类感兴趣，可以打开模类设计器，搭一个属于自己的自定义窗口；如果你对插件感兴趣，可以看看插件开发指南，写一个自己的小工具；如果你想让作品支持更多语言，可以做一份语言包分享给大家
 
-如果有任何问题，记得查阅 <a href="help/help.html" style="text-decoration: none; color: #AB92F5; font-weight: bold; font-size: 17px;"><img src="https://xxdz-official.github.io/x/emoji/思考.png" height="50" style="vertical-align: middle;"> 帮助文档</a> 的其他章节，或者访问我们的支持页面哦~ <img src="https://xxdz-official.github.io/x/emoji/害羞.png" height="50" style="vertical-align: middle;">
+如果有任何问题，记得查阅 <a href="help/help.html" style="text-decoration: none; color: #AB92F5; font-weight: bold; font-size: 17px;"><img src="https://xxdz-official.github.io/x/emoji/思考.png" height="50" style="vertical-align: middle;"> 帮助文档</a> 的其他章节，或者访问我的支持页面哦~ <img src="https://xxdz-official.github.io/x/emoji/害羞.png" height="50" style="vertical-align: middle;">
 
 ---
 

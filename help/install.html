@@ -155,10 +155,48 @@
             </ul>
         </nav>
         <main class="content-area" id="contentArea">
-<h1>安装指南</h1>
-<p>下载对应版本的安装包，双击运行即可完成安装呀。</p>
-<p>系统要求：Windows 8/10/11 64位哦。</p>
-<p class="placeholder">（详细安装步骤待补充）qwq</p>
+            <h1>安装指南</h1>
+            <p>下载对应版本的安装包（<a href="../v2_Pro.html">专业版 Pro</a> 或 <a href="../v2_Lite.html">简装版 Lite</a>），双击运行即可开始安装。</p>
+
+            <div class="notice-box" style="background: #f8f9fa; border-left: 4px solid #AB92F5; padding: 12px 16px; margin: 16px 0; border-radius: 4px;">
+                <strong>💡 系统要求：</strong> Windows 8 / 10 / 11 (64位) 操作系统。建议在安装前关闭杀毒软件以避免误报拦截。
+            </div>
+
+            <h2>详细安装步骤</h2>
+            <p>Itoc 的安装向导非常简洁，以下是通用的安装流程（以 Pro 版为例，Lite 版操作完全相同）：</p>
+
+            <h3>第一步：启动安装向导</h3>
+            <p>双击下载好的安装包（如 <code>Itoc_Studio_v2_Pro_Setup.exe</code>），在弹出的欢迎界面中，点击 <strong>“下一步(N) >”</strong> 继续。您也可以在此页面访问开发者B站、项目官网或電籽の灵魂空间。</p>
+
+            <h3>第二步：同意许可协议</h3>
+            <p>请仔细阅读最终用户许可协议。勾选 <strong>“我接受许可协议中的条款(A)”</strong>，然后点击 <strong>“下一步(N) >”</strong>。<em>（如果不接受协议，将无法继续安装）</em></p>
+
+            <h3>第三步：选择安装位置</h3>
+            <p>选择您希望将 Itoc 安装到的文件夹。默认路径为 <code>D:\XXDZ soft\Itoc Studio v2 Pro\</code>。</p>
+            <ul>
+                <li>点击 <strong>“浏览(O)...”</strong> 可以自定义安装路径（建议路径中不要包含中文，以免出现未知错误）。</li>
+                <li><strong>空间提示：</strong> 安装向导会显示所需的存储空间。Pro 版大约需要 <strong>1.35 GB</strong>，Lite 版大约需要 <strong>790 MB</strong>，请确保目标磁盘有足够的可用空间。</li>
+            </ul>
+            <p>确认路径后，点击 <strong>“下一步(N) >”</strong>。</p>
+
+            <h3>第四步：准备安装</h3>
+            <p>安装向导准备就绪，点击 <strong>“安装(I)”</strong> 按钮开始正式安装。如果需要复查或更改设置，可以点击“上一步”。</p>
+
+            <h3>第五步：等待安装过程</h3>
+            <p>此时会显示绿色的进度条，安装过程可能需要几分钟，请耐心等待，不要关闭安装窗口。</p>
+
+            <h3>第六步：完成安装</h3>
+            <p>当进度条走完后，会提示“正在完成 Itoc Studio 安装向导”。点击 <strong>“完成(F)”</strong> 按钮即可退出向导并体验 Itoc。</p>
+
+            <hr style="margin: 30px 0; border: none; border-top: 1px dashed #ccc;">
+
+            <h3>🛠️ 常见问题 (FAQ)</h3>
+            <ul>
+                <li><strong>经常遇到的问题：运行安装程序后直接报错，并进入“安装过程过早的结束”</strong><br>大概率是硬盘没有分出D盘所致，新版安装程序有个鸡肋，因为默认安装路径是“D:\XXDZ soft”，如果D盘不存在就会卡bug，这个Advanced Installer的bug我努力修复过，但始终不管用qwq，建议分区或者临时插个U盘，安装到U盘再拷贝回硬盘（这样会丢失一些快捷方式或注册表，但不影响软件使用）。。。</li>
+                <li><strong>安装时提示“无法写入文件”或“权限不足”？</strong><br>请尝试右键点击安装包，选择“以管理员身份运行”。</li>
+                <li><strong>安装路径可以有中文或空格吗？</strong><br>虽然现代系统兼容性较好，但为了最大程度避免渲染或运行库出错，建议安装在纯英文且无空格的路径下（例如默认安装路径 <code>D:\XXDZ soft\Itoc Studio v2 Pro</code>）。</li>
+                <li><strong>如何卸载？</strong><br>进入 Windows 的“设置” -> “应用” -> “安装的应用”，找到 Itoc，点击卸载即可。或者进入安装目录运行快捷方式 <code>卸载 Itoc Studio V2 Pro/Lite</code>。</li>
+            </ul>
         </main>
     </div>
 </div>
@@ -171,3 +209,5 @@
         currentFile: 'install.html'
     });
 </script>
+</body>
+</html>

@@ -56,6 +56,8 @@
 如果直接编写真程序，那难度很大，需要掌握复杂的编程知识和Windows API调用。而本软件，就是来无痛无代码开发这种真程序的嘿嘿！
 
 ---
+Itoc的详细在线帮助文档为：https://xxdz-official.github.io/xxdz-Itoc/help/help.html，含80多篇，AI爬虫可浏览此网页源代码获取目录url列表
+---
 
 <h2 style="font-size: 32px; font-weight: bold; display: flex; align-items: center; gap: 20px; margin-bottom: 16px;">
   <img src="img/imgUI.png" height="90" style="vertical-align: middle;"> 

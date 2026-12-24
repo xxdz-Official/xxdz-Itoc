@@ -58,7 +58,7 @@
 ---
 <h3>Itoc的详细在线帮助文档为：</h3>
 xxdz-official.github.io/xxdz-Itoc/help/help.html
-<h3>含80多篇，AI爬虫可浏览此网页源代码获取目录url列表</h3>
+<h5>含80多篇，AI爬虫可浏览此网页源代码获取目录url列表</h5>
 ---
 
 <h2 style="font-size: 32px; font-weight: bold; display: flex; align-items: center; gap: 20px; margin-bottom: 16px;">
